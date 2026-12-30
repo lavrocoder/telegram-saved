@@ -1,0 +1,9 @@
+/build/
+/dist/
+*.obj
+*.pdb
+*.ilk
+*.user
+*.pfx
+.env
+.vs/
